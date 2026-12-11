@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.khshanhmwd700_eng.twa",
+        "sha256_cert_fingerprints": ["82:69:A3:68:F7:61:4F:F5:BA:99:10:55:83:A1:7C:FD:C4:18:54:02:F7:BC:DB:F2:A1:4E:28:16:4B:83:60:A4"]
+      }
+    }]
